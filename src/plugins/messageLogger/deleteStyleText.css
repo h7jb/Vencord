@@ -1,4 +1,5 @@
-:has(> .messagelogger-deleted) {
+.theme-dark,
+.theme-light {
     --vc-ml-original-text-default: var(--text-default);
 }
 
